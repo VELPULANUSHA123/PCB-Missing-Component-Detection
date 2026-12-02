@@ -1,0 +1,10 @@
+
+streamlit
+opencv-python
+numpy
+pillow
+scikit-image
+pandas
+matplotlib
+streamlit-drawable-canvas
+
